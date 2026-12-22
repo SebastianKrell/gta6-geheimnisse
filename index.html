@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GTA VI – Geheimnisse &amp; 100%</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GTA VI <span>Geheimnisse &amp; 100%</span></h1>
+        <p class="sub">Nur das Nötigste: Ort, Schritte, Codes, Belohnung.</p>
+        <nav>
+            <button data-tab="secrets" class="active">Geheimnisse</button>
+            <button data-tab="checklist">100%-Checkliste</button>
+            <button data-tab="collectibles">Sammelobjekte</button>
+        </nav>
+        <input id="search" type="search" placeholder="Suchen … (z. B. Bunker, Code, Big Pine)">
+    </header>
+
+    <main>
+        <section id="secrets" class="tab active"></section>
+        <section id="checklist" class="tab"></section>
+        <section id="collectibles" class="tab"></section>
+    </main>
+
+    <footer>
+        <p>Inoffizielles Fanprojekt, nicht mit Rockstar Games verbunden. Angaben aus Community-Guides zusammengefasst, Quellen je Eintrag verlinkt.
+        <span class="badge unsure">unsicher</span> = nur eine Quelle oder widersprüchliche Angaben.</p>
+        <p>Fortschritt wird lokal im Browser gespeichert. <button id="reset">Fortschritt zurücksetzen</button></p>
+        <p id="updated"></p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
